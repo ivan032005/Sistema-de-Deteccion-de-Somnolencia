@@ -1,0 +1,6 @@
+{
+  "name": "Dashboard Detección de Fatiga",
+  "description": "Panel interactivo de telemetría y simulación en tiempo real para el sistema de detección de fatiga en conductores (EAR, PERCLOS, MAR, Pose de Cabeza, Alertas y Logs).",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
